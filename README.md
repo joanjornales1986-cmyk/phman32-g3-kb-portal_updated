@@ -1,6 +1,6 @@
 # phman32-g3-kb-portal_updated
 
-https://joanjornales1986-cmyk.github.io/phman32-g3-kb-portal-2026/
+https://joanjornales1986-cmyk.github.io/phman32-g3-kb-portal_updated/
 <img width="458" height="104" alt="kb g3" src="https://github.com/user-attachments/assets/eaf2d0e7-0b05-411b-be6d-fef7b04b6405" />
 
 
